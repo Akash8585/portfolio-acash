@@ -41,10 +41,10 @@ export default function ProjectRow({ project, layout }: Props) {
         {image ? (
           <Image
             src={image}
-            alt={`${name} screenshot`}
+            alt={project.imageAlt ?? `${name} screenshot`}
             fill
             sizes={compact ? "(min-width: 640px) 20rem, 100vw" : "(min-width: 640px) 13rem, 100vw"}
-            className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
+            className={cn("transition-transform duration-300 group-hover:scale-[1.03]", project.imageFit === "contain" ? "object-contain" : "object-cover object-top")}
           />
         ) : (
           <Tile name={name} language={language} mark={mark} />

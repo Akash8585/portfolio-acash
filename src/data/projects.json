@@ -1,6 +1,23 @@
 {
   "projects": [
     {
+      "name": "Siela AI",
+      "description": "Agentic AI sales and marketing SaaS for B2B teams, with 100 customers. As CTO, I helped build autonomous lead research, multichannel outreach, cloud browser automation, durable agent workflows, CRM, billing, and an Electron desktop app.",
+      "href": "https://siela.in/",
+      "image": "/siela.png",
+      "imageAlt": "Siela AI marketing agents and outreach approval example",
+      "imageFit": "contain",
+      "language": "TypeScript",
+      "tags": ["Agentic AI", "Next.js", "TypeScript", "PostgreSQL", "React", "Node.js", "Playwright", "AWS", "Docker", "Electron", "Dodo Payments"],
+      "links": [
+        {
+          "name": "Website",
+          "href": "https://siela.in/",
+          "icon": "globe"
+        }
+      ]
+    },
+    {
       "name": "BuilderBridge",
       "description": "AI-assisted construction control room that connects schedules, critical-path planning, weekly commitments, field progress, RFIs, and project documents. Its project-aware agent cites live data, prepares reviewable changes, and applies them only after permission checks and human approval.",
       "href": "https://builderbridge.vercel.app/",

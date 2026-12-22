@@ -99,7 +99,7 @@ function buildCareerDocs(name: string): Document[] {
   return career.map((c) =>
     card(
       [
-        `Work experience: ${name} worked as ${c.title} at ${c.name} from ${c.start} to ${c.end ?? "present"}${c.location ? ` (${c.location.toLowerCase()})` : ""}.`,
+        `Work experience: ${name}, ${c.title} at ${c.name}. ${c.start}${c.end ? ` to ${c.end}` : /\d/.test(c.start) ? " to present" : ""}${c.location ? ` (${c.location.toLowerCase()})` : ""}.`,
         c.description?.length ? `What he did at ${c.name}: ${c.description.join(" ")}` : "",
         c.tech?.length ? `Technologies used at ${c.name}: ${c.tech.join(", ")}.` : "",
         `Company website: ${c.href}`,

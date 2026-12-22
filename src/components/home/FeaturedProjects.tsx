@@ -3,8 +3,7 @@ import { projectSchema } from "@/lib/schemas";
 import { markForProject } from "@/lib/techIcons";
 import ProjectRow from "../projects/ProjectRow";
 
-/** Four that best show range: consensus, low latency, Kubernetes, applied AI. */
-const FEATURED = ["BuilderBridge", "SynergySphere", "Claso", "Ramso"];
+const FEATURED = ["Siela AI", "BuilderBridge", "Claso", "Ramso"];
 
 export default function FeaturedProjects() {
   const all = projectSchema.parse(data).projects;

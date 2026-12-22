@@ -54,7 +54,7 @@ for (const f of profile.faq) {
 for (const c of career) {
   add(
     [
-      `${name} at ${c.name}: ${c.title}, ${c.start} to ${c.end ?? "present"}${c.location ? ` (${c.location})` : ""}.`,
+      `${name} at ${c.name}: ${c.title}, ${c.start}${c.end ? ` to ${c.end}` : /\d/.test(c.start) ? " to present" : ""}${c.location ? ` (${c.location})` : ""}.`,
       c.description?.join(" ") ?? "",
       c.tech?.length ? `Technologies: ${c.tech.join(", ")}.` : "",
     ]

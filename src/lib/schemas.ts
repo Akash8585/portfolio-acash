@@ -27,6 +27,8 @@ const project = z.object({
   description: z.string(),
   href: z.string().url().optional(),
   image: z.string().optional(),
+  imageAlt: z.string().optional(),
+  imageFit: z.enum(["cover", "contain"]).optional(),
   /** Primary implementation language, used by the project filters. */
   language: z.string().optional(),
   tags: z.array(z.string()),

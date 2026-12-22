@@ -22,31 +22,14 @@ export default function ExperiencePage() {
       <header>
         <PageTitle label="WORK" title="Work" />
         <p className="measure mt-4 text-muted-foreground sm:text-lg">
-          A degree in progress at IIT Madras, a hackathon build, and the public
-          projects on {os.name}.
+          Technical leadership and hands-on engineering at Siela AI, studies at
+          IIT Madras, and independent projects on {os.name}.
         </p>
       </header>
 
-      {education.length > 0 && (
-        <section>
-          <SectionHeading label="01 / EDUCATION" title="Education" />
-          <Timeline
-            items={education.map((e) => ({
-              name: e.name,
-              href: e.href,
-              title: e.title,
-              logo: e.logo,
-              start: e.start,
-              end: e.end,
-              description: e.description,
-            }))}
-          />
-        </section>
-      )}
-
       {career.length > 0 && (
         <section>
-          <SectionHeading label="02 / HACKATHONS" title="Hackathons" />
+          <SectionHeading label="01 / EXPERIENCE" title="Experience" />
           <Timeline
             items={career.map((c) => ({
               name: c.name,
@@ -58,6 +41,23 @@ export default function ExperiencePage() {
               end: c.end,
               description: c.description,
               tech: c.tech,
+            }))}
+          />
+        </section>
+      )}
+
+      {education.length > 0 && (
+        <section>
+          <SectionHeading label="02 / EDUCATION" title="Education" />
+          <Timeline
+            items={education.map((e) => ({
+              name: e.name,
+              href: e.href,
+              title: e.title,
+              logo: e.logo,
+              start: e.start,
+              end: e.end,
+              description: e.description,
             }))}
           />
         </section>

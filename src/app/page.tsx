@@ -61,12 +61,11 @@ export default async function Home() {
         <p className="mt-8 text-[17px] leading-relaxed">{profile.lede}</p>
         <ul className="intro-list mt-3 flex flex-col gap-1.5 text-[15px] leading-relaxed text-muted-foreground">
           <li>
-            Lately that means BuilderBridge, a construction control room whose
-            agent cites live project data and applies changes only after a
-            person approves them.
+            At <a href="https://siela.in/" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground hover:text-signal">Siela AI</a>, I work on autonomous sales agents, CRM-integrated outreach,
+            cloud browser automation, and production software delivery.
           </li>
           <li>
-            The work on this site is public on{" "}
+            My public projects are on{" "}
             <a
               href={profile.openSource.href}
               target="_blank"
@@ -75,7 +74,7 @@ export default async function Home() {
             >
               GitHub
             </a>
-            , from a hackathon workspace to tools for video, code, and outreach.
+            , including BuilderBridge, a construction control room with an agent that cites live data and proposes reviewable changes.
           </li>
           <li>
             Studying data science and applications at IIT Madras, and shipping

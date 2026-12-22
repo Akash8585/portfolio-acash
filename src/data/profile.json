@@ -1,29 +1,33 @@
 {
   "name": "Akash Kumar Prasad",
   "shortName": "Akash",
-  "headline": "Full-stack developer building AI-powered web apps and the backends behind them.",
+  "headline": "CTO at Siela AI | Agentic AI systems, full-stack engineering, and cloud infrastructure.",
   "location": "India",
   "email": "akash.iit.work@gmail.com",
   "site": "https://akashkumarprasad.com",
   "resume": "/Akash_resume.pdf",
   "greeting": "hi, akash here",
-  "tagline": "B.S. in Data Science and Applications at IIT Madras.",
-  "lede": "Full-stack developer. I like building AI-powered products, the backends behind them, and interfaces that stay out of the way.",
+  "tagline": "CTO at Siela AI · B.S. in Data Science and Applications at IIT Madras.",
+  "lede": "I'm a hands-on CTO and AI systems engineer, building autonomous agents, cloud infrastructure, and full-stack products. At Siela AI, we've reached 100 customers.",
   "assistantName": "Ask Akash",
   "assistantGreeting": "Hi. I answer questions about Akash from the notes on this site: his projects, his studies at IIT Madras, and how to reach him. If it is not written down here, I will say so.",
   "chatSuggestions": [
+    "What does Akash do at Siela AI?",
     "What is BuilderBridge?",
     "Which projects use Python?",
-    "What did he build at the Odoo hackathon?",
     "How can I contact him?"
   ],
   "summary": [
+    "Akash is the Chief Technology Officer (CTO) of Siela AI, an agentic AI sales and marketing SaaS platform for B2B teams that has reached 100 customers.",
+    "His hands-on CTO work covers autonomous lead generation, CRM-integrated outreach, cloud browser infrastructure, LLM orchestration, SaaS payments and authentication, Electron desktop engineering, and production releases.",
     "Akash is pursuing a B.S. in Data Science and Applications at the Indian Institute of Technology Madras.",
     "He builds full-stack products with Next.js, TypeScript, Python, and PostgreSQL, including AI features that stay tied to real project data.",
-    "The projects on this site are public on GitHub, including BuilderBridge, SynergySphere, Claso, Ramso, IntelCraft, a Telegram reminder bot, and YT-Slice.",
+    "His public GitHub projects include BuilderBridge, SynergySphere, Claso, Ramso, IntelCraft, a Telegram reminder bot, and YT-Slice.",
     "At the Odoo x Paradox hackathon at IIT Madras he built SynergySphere, a team workspace with tasks, chat, mentions, and dashboards."
   ],
   "focus": [
+    "Agentic AI systems, autonomous sales workflows, LLM tool orchestration, and cloud browser automation",
+    "SaaS infrastructure, transactional CRM, billing, authentication, Electron apps, and AWS release engineering",
     "AI-assisted web products with Next.js, the Vercel AI SDK, and human approval before writes",
     "Python services for video generation, code comments, and Telegram agents",
     "PostgreSQL, Prisma, Drizzle, and auth with Better Auth",
@@ -32,7 +36,7 @@
   "skills": [
     {
       "group": "Languages",
-      "items": ["TypeScript", "JavaScript", "Python", "SQL"]
+      "items": ["TypeScript", "JavaScript", "Python", "SQL", "PowerShell", "Bash"]
     },
     {
       "group": "Frontend",
@@ -47,7 +51,7 @@
     },
     {
       "group": "Backend and APIs",
-      "items": ["Node.js", "FastAPI", "WebSockets", "REST"]
+      "items": ["Node.js", "Express", "FastAPI", "WebSockets", "REST"]
     },
     {
       "group": "Databases and storage",
@@ -65,6 +69,9 @@
       "group": "AI and ML",
       "items": [
         "Vercel AI SDK",
+        "LLM orchestration",
+        "DeepSeek",
+        "Human-in-the-loop workflows",
         "OpenAI",
         "Groq",
         "Gemini",
@@ -75,11 +82,15 @@
     },
     {
       "group": "DevOps and cloud",
-      "items": ["Docker", "Git", "GitHub", "Vercel", "Render", "Railway"]
+      "items": ["AWS", "Docker", "Nginx", "Cloudflare", "Git", "GitHub", "Vercel", "Render", "Railway"]
+    },
+    {
+      "group": "Desktop and automation",
+      "items": ["Electron", "Vite", "Playwright", "Chromium", "electron-builder"]
     },
     {
       "group": "Tools and practices",
-      "items": ["DBMS", "Data Science", "Postman", "REST APIs"]
+      "items": ["DBMS", "Data Science", "Postman", "REST APIs", "OAuth", "Dodo Payments", "Release engineering"]
     }
   ],
   "openSource": {
@@ -95,6 +106,11 @@
   },
   "achievements": [
     {
+      "title": "Siela AI reached 100 customers",
+      "detail": "As CTO, helped build and ship the agentic AI SaaS platform with the Siela engineering team.",
+      "mark": "100"
+    },
+    {
       "title": "Odoo x Paradox Hackathon, IIT Madras",
       "detail": "Built SynergySphere, a team workspace with tasks, threaded chat, mentions, notifications, and project dashboards.",
       "mark": "2025"
@@ -103,12 +119,16 @@
   "roles": [],
   "faq": [
     {
+      "q": "What is Akash's role at Siela AI?",
+      "a": "Akash is the Chief Technology Officer (CTO) and a hands-on AI systems engineer at Siela AI (https://siela.in/). The platform has reached 100 customers. He worked on autonomous Lead Finder, multichannel outreach, cloud browser infrastructure, desktop releases, billing, and authentication. His repository-verified contribution period spans July–November 2026, with 382 attributed commits and 26 desktop release commits. His exact CTO start date is unspecified."
+    },
+    {
       "q": "Where is Akash studying?",
       "a": "Akash is pursuing a B.S. in Data Science and Applications at the Indian Institute of Technology Madras."
     },
     {
       "q": "What kind of work does Akash enjoy most?",
-      "a": "He builds full-stack products where an interface and a backend have to agree: AI features that cite live data, Python tools for video and code, and small agents that turn a message into a scheduled task."
+      "a": "He builds reliable agentic AI and full-stack products, including cloud-hosted sales agents at Siela AI, AI features that cite live data, and Python tools for video and code."
     },
     {
       "q": "How can I contact Akash?",

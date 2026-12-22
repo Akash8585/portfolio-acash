@@ -21,8 +21,8 @@ export default function ProjectPage() {
       <header>
         <PageTitle label="PROJECTS" title="Projects" />
         <p className="measure mt-4 text-muted-foreground sm:text-lg">
-          {projects.length} things built for a hackathon, coursework, and the
-          products he wanted to exist. Most link to source.
+          {projects.length} projects, from a commercial AI SaaS platform to
+          independent tools, coursework, and hackathon builds.
         </p>
       </header>
       <ProjectsBrowser projects={projects} />

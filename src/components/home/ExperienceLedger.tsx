@@ -11,13 +11,13 @@ function periodEnd(start: string, end?: string) {
 }
 
 /**
- * Study and builds, newest context first. The full record lives on
+ * Work and study, newest work first. The full record lives on
  * /experience. A packet runs down the list when it scrolls in (PacketTrack).
  */
 export default function ExperienceLedger() {
   const education = educationSchema.parse(educationData).education;
   const career = careerSchema.parse(careerData).career;
-  const items = [...education, ...career];
+  const items = [...career, ...education];
 
   return (
     <PacketTrack>

@@ -1,6 +1,23 @@
 {
   "career": [
     {
+      "name": "Siela AI",
+      "href": "https://siela.in/",
+      "title": "Chief Technology Officer (CTO)",
+      "logo": "/siela-mark.svg",
+      "start": "Current role",
+      "description": [
+        "Hands-on CTO of an agentic AI SaaS platform for founders and B2B teams. Helped evolve Siela from an AI work OS into a cloud-based sales and marketing platform that has reached 100 customers.",
+        "Engineered autonomous lead research, qualification, and outreach across LinkedIn, X, and Gmail, with synchronized CRM records and automated follow-ups.",
+        "Contributed to the migration to server-side agents, building isolated cloud browser profiles, persistent sessions, async job execution, and scheduling that works even when customers' computers are offline.",
+        "Developed durable LLM tool-calling workflows with pause, resume, recovery, human approvals, execution traces, and validated CRM transactions.",
+        "Implemented Dodo Payments billing and subscription reconciliation, secure onboarding, OAuth and email OTP, and API-level entitlement enforcement.",
+        "Worked on Electron desktop development, versioned APIs, Windows and macOS packaging, automatic updates, CDN distribution, and AWS production release automation.",
+        "Repository history from July–November 2026 records 382 attributed commits (326 non-merge), including 26 desktop release commits, within a collaborative engineering team."
+      ],
+      "tech": ["TypeScript", "Next.js", "React", "Node.js", "PostgreSQL", "Playwright", "AWS", "Docker", "Electron", "LLM APIs"]
+    },
+    {
       "name": "Odoo x Paradox Hackathon",
       "href": "https://github.com/Akash8585/SynergySphere",
       "title": "Built SynergySphere",
